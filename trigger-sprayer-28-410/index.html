@@ -55,7 +55,13 @@
     html.dark .static-page .explore { border-color: #444; color: #94a3b8; }
     .static-page .explore a { color: #2563eb; text-decoration: none; }
     .static-page .explore a:hover { text-decoration: underline; }
-  </style>
+      .static-page table, .entry-content table { width: 100%; border-collapse: collapse; margin: 0 0 1.25rem; font-size: 0.92rem; }
+    .static-page th, .entry-content th { background: #f1f5f9; text-align: left; padding: 0.6rem 0.7rem; border: 1px solid #e2e8f0; font-weight: 600; }
+    .static-page td, .entry-content td { padding: 0.6rem 0.7rem; border: 1px solid #e2e8f0; vertical-align: top; }
+    html.dark .static-page th, html.dark .entry-content th { background: #2a2a2a; border-color: #444; }
+    html.dark .static-page td, html.dark .entry-content td { border-color: #444; }
+    @media (max-width: 700px) { .static-page table, .entry-content table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; } .static-page th, .static-page td, .entry-content th, .entry-content td { padding: 0.45rem 0.5rem; } }
+</style>
   <script>
     (function() {
       var isInIframe = window.self !== window.top;
